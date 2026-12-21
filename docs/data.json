@@ -27,21 +27,15 @@
   }
  },
  "bookable_dates": [
-  "2026-12-20",
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "release_time": "07:30",
  "min_minutes": 60,
  "days": {
-  "2026-12-20": {
-   "Bubble Court 1": [],
-   "Bubble Court 2": [],
-   "Bubble Court 3": [],
-   "Bubble Court 4": []
-  },
   "2026-12-21": {
    "Bubble Court 1": [],
    "Bubble Court 2": [],
@@ -119,7 +113,13 @@
    "Bubble Court 2": [],
    "Bubble Court 3": [],
    "Bubble Court 4": []
+  },
+  "2027-01-03": {
+   "Bubble Court 1": [],
+   "Bubble Court 2": [],
+   "Bubble Court 3": [],
+   "Bubble Court 4": []
   }
  },
- "changed_at": "2026-12-20T11:07:15-07:00"
+ "changed_at": "2026-12-21T08:55:57-07:00"
 }
